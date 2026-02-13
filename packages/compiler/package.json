@@ -1,0 +1,19 @@
+{
+  "name": "compiler",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Compiler pipeline for generating backend artifacts from the visual builder.",
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "ts-node-dev --respawn src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.3.3"
+  }
+}

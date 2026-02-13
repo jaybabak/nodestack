@@ -1,0 +1,27 @@
+{
+  "name": "nodestack",
+  "version": "0.0.1",
+  "description": "A meta framework for backend as a service.",
+  "keywords": [
+    "BaaS"
+  ],
+  "license": "MIT",
+  "author": "Sami Malik",
+  "type": "commonjs",
+  "main": "index.js",
+  "private": true,
+  "workspaces": [
+    "apps/api",
+    "apps/ui",
+    "packages/compiler"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev --workspace api",
+    "build:api": "npm run build --workspace api",
+    "start:api": "npm run start --workspace api",
+    "compose:up": "docker compose up --build",
+    "compose:down": "docker compose down",
+    "test": "echo \"No tests yet\""
+  },
+  "packageManager": "pnpm@9.15.0+sha512.76e2379760a4328ec4415815bcd6628dee727af3779aaa4c914e3944156c4299921a89f976381ee107d41f12cfa4b66681ca9c718f0668fa0831ed4c6d8ba56c"
+}

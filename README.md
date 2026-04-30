@@ -3,17 +3,13 @@
 **Design your backend as a graph. Compile it to real code.**
 
 Nodestack is an **open-source, node-based backend framework compiler**.  
-It lets developers visually design backend architecture — data models, APIs, permissions, and integrations — as a graph of nodes, then **compile that graph into real, owned backend code**.
-
-No hosted runtime.  
-No lock-in.  
-No black boxes.
+It lets developers visually design backend architecture — data models, APIs, permissions, and integrations — as a graph of nodes, then **compile that graph into real, owned backend code**. No hosted runtime or lock-in. 
 
 ---
 
 ## Why Nodestack?
 
-Backend frameworks today force you to choose between:
+Backend frameworks force you to choose between:
 
 - ✋ **Boilerplate hell** (hand-rolled NestJS/Express)
 - 🔒 **Platform lock-in** (BaaS / runtime engines)
@@ -33,12 +29,12 @@ If you can *see* your backend, you can reason about it, extend it, and trust it.
 
 In Nodestack, backend concepts are modeled as nodes:
 
+- Infrastructure & integrations (Supabase, S3, OpenAI > agent, WebRTC)
 - Data models (tables)
 - Relationships (foreign keys)
 - API endpoints
 - Permissions & roles
 - Filters & parameters
-- Infrastructure & integrations
 
 Nodes connect to each other to form a **backend graph**.
 
@@ -52,9 +48,9 @@ It **compiles** your backend.
 
 From a single graph, Nodestack generates:
 
-- Prisma schemas & migrations
-- NestJS modules & services
-- GraphQL APIs (REST later)
+- Prisma/DB schemas & migrations
+- NestJS modules & services/Express server
+- GraphQL APIs
 - Auth guards & permission logic
 
 You own the output. Run it anywhere.
